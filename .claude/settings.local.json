@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash",
+      "WebFetch(domain:github.com)",
+      "Bash(claude mcp add drawio -- npx -y @drawio/mcp 2>&1)",
+      "Bash(python3 -c \"import json,sys; d=json.load\\(sys.stdin\\); projects=d.get\\(''''projects'''',{}\\); [print\\(json.dumps\\(v.get\\(''''mcpServers'''',{}\\), indent=2\\)\\) for k,v in projects.items\\(\\) if ''''video_downloadhelper'''' in k]\")",
+      "WebFetch(domain:raw.githubusercontent.com)"
+    ]
+  }
+}
